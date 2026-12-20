@@ -1,6 +1,8 @@
 # AI Lead Outreach & Follow-Up Automation (n8n + Gemini)
 
-[![Watch the demo](demo-thumbnail.png)](demo.mp4)
+[![Watch the demo](demo-thumbnail.png)](https://www.loom.com/share/4ccc930d04a940539ad2502f9ef3d39f)
+
+▶️ **[Watch the walkthrough video on Loom](https://www.loom.com/share/4ccc930d04a940539ad2502f9ef3d39f)**
 
 An n8n workflow that cleans leads from Google Sheets, writes personalised
 emails with Gemini, follows up in the same Gmail thread, classifies replies,
@@ -23,5 +25,4 @@ can be saved as a draft first.
 |---|---|
 | `prompt.md` | The Gemini system prompt |
 | `sample_leads.csv` | Demo leads, including rows built to fail validation |
-| `demo.mp4` | Walkthrough video |
 | `demo-thumbnail.png` | Workflow snapshort |
